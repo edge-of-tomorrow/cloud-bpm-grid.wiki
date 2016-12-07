@@ -1,0 +1,1 @@
+* Keycloak user info integration to provide names, emails, groups, etc.
