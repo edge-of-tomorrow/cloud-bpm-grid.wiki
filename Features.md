@@ -1,1 +1,1 @@
-* Keycloak user info integration to provide names, emails, groups, etc.
+* User info for jBPM and Process Server taken from Keycloak to provide names, emails, groups, etc. - [article](http://www.bek.link/user-info-for-jbpm-and-process-server-taken-from-keycloak/)
